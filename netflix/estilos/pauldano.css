@@ -1,0 +1,82 @@
+*{
+	padding:0 ;
+	margin:0 ;
+	box-sizing: border-box;
+}
+
+
+body{
+	background: #141414;
+	color: white;
+	font-family: arial;
+}
+
+
+
+header .logo img{
+	width: 10%;
+}
+
+main .contenedor{
+	width: 90%;
+	margin:0 auto;
+	background: #141414;
+}
+
+main .perfil .foto{
+	width: 150px;
+	height: 150px;
+	background: purple;
+	border: 5px solid #252525;
+}
+
+main .perfil .foto:hover{
+	border:5px solid white;
+	transition: 0.5s;
+}
+
+main .perfiles{
+	display: flex;
+	justify-content: space-evenly;
+}
+
+main .perfiles .nombre{
+	margin:15px 0;
+	text-align: center;
+}
+
+main .bienvenida{
+	text-align: center;
+	margin:35px;
+	font-size: 30px;
+}
+
+.boton a{
+	color: #8c8c8c;
+	text-decoration: none;
+	border: 1px solid #8c8c8c;
+	padding: 12px 50px;
+	display: inline-block;
+	letter-spacing: 2px;
+}
+
+.boton a:hover{
+	color: white;
+	border: 1px solid white;
+	transition: 0.5s;
+}
+
+main .boton{
+	text-align: center;
+	margin: 50px 0;
+}
+
+footer{
+	text-align: center;
+	padding: 30px;
+}
+
+main .perfiles .foto img{
+	width: 100%;
+	height: 100%;
+}

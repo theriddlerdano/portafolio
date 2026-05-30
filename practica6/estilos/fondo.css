@@ -1,0 +1,41 @@
+body{
+	background: url("../img/calajo.jpg");
+	background-repeat: no-repeat;
+	background-size: cover;
+}
+
+header, main, footer{
+	background: white;
+	width: 70%;
+	margin: 10px auto;
+	padding: 15px;
+	border-radius: 20px;
+}
+
+.boton{
+	display:block;
+	width:250px;
+
+	margin:30px auto;
+
+	background:#000000;
+	color:white;
+
+	text-decoration:none;
+	text-align:center;
+
+	padding:15px;
+	border-radius:30px;
+
+	font-weight:bold;
+
+	transition:0.3s;
+}
+
+.boton:hover{
+	background:#FF007F;
+
+	transform:scale(1.05);
+
+	box-shadow:0 0 15px #FF007F;
+}
